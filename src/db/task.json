@@ -1,0 +1,29 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Product 1",
+      "image": "https://rg.ru/uploads/images/198/53/13/Mech_bronzovogo_veka.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Product 2",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-PAIaCjdNl1dSoXX_BYKNc8IIsSmTIa4SkQ&s"
+    },
+    {
+      "id": 3,
+      "title": "Product 3",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJokAXfrp6J_s6eerqeaEZ2MItltCdVn4OIg&s"
+    },
+    {
+      "id": 4,
+      "title": "Product 4",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDEs9fwoqL3mlUpu8WVKvXGUZfSAxJ6SltAQ&s"
+    },
+    {
+      "id": 5,
+      "title": "Product 5",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEzu-WxKRNb7TG3FmA_QiH9QBD8IWR51hWkQ&s"
+    }
+  ]
+}
